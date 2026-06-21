@@ -1,0 +1,144 @@
+/* ==========================================================================
+   FIFA World Cup 2026 Prediction Center - theme overrides (darkmode.css)
+   ========================================================================== */
+
+/* 
+   Secara default website di-render dalam Dark Mode. 
+   File ini menyediakan selector ".light-theme" untuk merubah tampilan menjadi Light Mode.
+*/
+
+body.light-theme {
+  --primary-bg: #f8fafc;
+  --secondary-bg: #ffffff;
+  --card-bg: rgba(255, 255, 255, 0.75);
+  --card-border: rgba(15, 44, 89, 0.2);
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  
+  /* Overwrite background image gradient for light mode */
+  background-image: linear-gradient(to bottom, rgba(248, 250, 252, 0.9), rgba(15, 44, 89, 0.5)), url('../assets/stadium/stadium_bg.png');
+}
+
+/* Light Theme Component Tweaks */
+
+body.light-theme .navbar-custom {
+  background: rgba(255, 255, 255, 0.85);
+  border-bottom: 2px solid var(--fifa-gold);
+}
+
+body.light-theme .navbar-custom .navbar-brand {
+  color: #0f2c59;
+}
+
+body.light-theme .navbar-custom .nav-link {
+  color: #0f2c59;
+}
+
+body.light-theme .navbar-custom .nav-link:hover, 
+body.light-theme .navbar-custom .nav-link.active {
+  color: var(--white) !important;
+  background: #0f2c59;
+  box-shadow: 0 4px 12px rgba(15, 44, 89, 0.3);
+}
+
+body.light-theme .hero-title {
+  background: linear-gradient(135deg, #0f2c59 30%, #b8932d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+body.light-theme .hero-subtitle {
+  color: #334155;
+}
+
+body.light-theme .countdown-box {
+  background: rgba(15, 44, 89, 0.05);
+  border: 1px solid rgba(15, 44, 89, 0.15);
+}
+
+body.light-theme .countdown-label {
+  color: #475569;
+}
+
+body.light-theme .form-control-custom {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(15, 44, 89, 0.2);
+  color: #0f172a;
+}
+
+body.light-theme .form-control-custom:focus {
+  background: #ffffff;
+  border-color: #0f2c59;
+  box-shadow: 0 0 10px rgba(15, 44, 89, 0.15);
+  color: #0f172a;
+}
+
+body.light-theme select.form-control-custom option {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+body.light-theme .table-custom th {
+  background: rgba(15, 44, 89, 0.9);
+  color: var(--fifa-gold);
+}
+
+body.light-theme .table-custom td {
+  background: rgba(255, 255, 255, 0.85);
+  color: #0f172a;
+  border-bottom: 1px solid rgba(15, 44, 89, 0.1);
+}
+
+body.light-theme .table-custom tr:hover td {
+  background: rgba(15, 44, 89, 0.05);
+}
+
+body.light-theme .bracket-match-node {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(15, 44, 89, 0.15);
+}
+
+body.light-theme .bracket-match-node:hover {
+  border-color: #0f2c59;
+  box-shadow: 0 0 15px rgba(15, 44, 89, 0.15);
+}
+
+body.light-theme .bracket-team-slot {
+  background: rgba(15, 44, 89, 0.03);
+}
+
+body.light-theme .bracket-team-slot.winner {
+  background: rgba(0, 168, 107, 0.1);
+  border: 1px solid rgba(0, 168, 107, 0.25);
+  color: #008050;
+}
+
+body.light-theme .footer-custom {
+  background: #0f172a;
+  color: #94a3b8;
+  border-top: 2px solid var(--fifa-gold);
+}
+
+body.light-theme .toast-custom {
+  background: #ffffff !important;
+  border: 1px solid #0f2c59 !important;
+  color: #0f172a !important;
+}
+
+body.light-theme .toast-custom .toast-header {
+  background: rgba(15, 44, 89, 0.1) !important;
+  border-bottom: 1px solid rgba(15, 44, 89, 0.2) !important;
+  color: #0f2c59 !important;
+}
+
+body.light-theme .float-btn {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #0f2c59;
+  color: #0f2c59;
+}
+
+body.light-theme .float-btn:hover {
+  background: #0f2c59;
+  color: #ffffff;
+  box-shadow: 0 5px 15px rgba(15, 44, 89, 0.4);
+}
